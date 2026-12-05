@@ -1,0 +1,6 @@
+{
+  "name": "ParkSense — AI Smart Parking",
+  "description": "Détection en temps réel des places de parking par capteurs ultrasoniques ESP32 et prédiction Machine Learning des heures de forte affluence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
